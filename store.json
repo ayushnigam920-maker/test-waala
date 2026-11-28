@@ -1,0 +1,185 @@
+{
+  "currency": "INR",
+  "products": [
+    {
+      "id": "member",
+      "name": "Member",
+      "category": "Ranks",
+      "price": 1,
+      "tag": "STARTER",
+      "image": "assets/rank.svg",
+      "desc": "Your first step into the MergeSMP journey."
+    },
+    {
+      "id": "grinder",
+      "name": "Grinder",
+      "category": "Ranks",
+      "price": 49,
+      "tag": "POPULAR",
+      "image": "assets/rank.svg",
+      "desc": "Show your dedication and keep grinding."
+    },
+    {
+      "id": "vip",
+      "name": "VIP",
+      "category": "Ranks",
+      "price": 99,
+      "tag": "POPULAR",
+      "image": "assets/rank.svg",
+      "desc": "Stand out with a premium supporter rank."
+    },
+    {
+      "id": "mvp",
+      "name": "MVP",
+      "category": "Ranks",
+      "price": 199,
+      "tag": "ELITE",
+      "image": "assets/rank.svg",
+      "desc": "A bold upgrade for committed players."
+    },
+    {
+      "id": "legendary",
+      "name": "Legendary",
+      "category": "Ranks",
+      "price": 349,
+      "tag": "ELITE",
+      "image": "assets/rank.svg",
+      "desc": "Make your presence known across the server."
+    },
+    {
+      "id": "deadly",
+      "name": "Deadly",
+      "category": "Ranks",
+      "price": 499,
+      "tag": "RARE",
+      "image": "assets/rank.svg",
+      "desc": "A rare tier for dedicated players."
+    },
+    {
+      "id": "god",
+      "name": "God",
+      "category": "Ranks",
+      "price": 749,
+      "tag": "TOP TIER",
+      "image": "assets/rank.svg",
+      "desc": "A high-tier supporter experience."
+    },
+    {
+      "id": "immortal",
+      "name": "Immortal",
+      "category": "Ranks",
+      "price": 1000,
+      "tag": "ULTIMATE",
+      "image": "assets/rank.svg",
+      "desc": "The ultimate MergeSMP supporter rank."
+    },
+    {
+      "id": "shards-10",
+      "name": "10 Shards",
+      "category": "Shards",
+      "price": 5,
+      "tag": "STARTER",
+      "image": "assets/shard.svg",
+      "desc": "A shard pack to boost your in-game progress."
+    },
+    {
+      "id": "shards-50",
+      "name": "50 Shards",
+      "category": "Shards",
+      "price": 20,
+      "tag": "VALUE",
+      "image": "assets/shard.svg",
+      "desc": "A shard pack to boost your in-game progress."
+    },
+    {
+      "id": "shards-100",
+      "name": "100 Shards",
+      "category": "Shards",
+      "price": 35,
+      "tag": "VALUE",
+      "image": "assets/shard.svg",
+      "desc": "A shard pack to boost your in-game progress."
+    },
+    {
+      "id": "shards-1000",
+      "name": "1,000 Shards",
+      "category": "Shards",
+      "price": 250,
+      "tag": "POPULAR",
+      "image": "assets/shard.svg",
+      "desc": "A shard pack to boost your in-game progress."
+    },
+    {
+      "id": "shards-5000",
+      "name": "5,000 Shards",
+      "category": "Shards",
+      "price": 1250,
+      "tag": "MEGA",
+      "image": "assets/shard.svg",
+      "desc": "A shard pack to boost your in-game progress."
+    },
+    {
+      "id": "shards-20000",
+      "name": "20,000 Shards",
+      "category": "Shards",
+      "price": 5000,
+      "tag": "MEGA",
+      "image": "assets/shard.svg",
+      "desc": "A shard pack to boost your in-game progress."
+    },
+    {
+      "id": "key-common",
+      "name": "Common Key",
+      "category": "Crate Keys",
+      "price": 5,
+      "tag": "COMMON",
+      "image": "assets/common.svg",
+      "desc": "Unlock rewards from the Common Crate."
+    },
+    {
+      "id": "key-gold",
+      "name": "Gold Key",
+      "category": "Crate Keys",
+      "price": 15,
+      "tag": "GOLD",
+      "image": "assets/gold.svg",
+      "desc": "Unlock rewards from the Gold Crate."
+    },
+    {
+      "id": "key-prime",
+      "name": "Prime Key",
+      "category": "Crate Keys",
+      "price": 30,
+      "tag": "PRIME",
+      "image": "assets/prime.svg",
+      "desc": "Unlock rewards from the Prime Crate."
+    },
+    {
+      "id": "key-crimson",
+      "name": "Crimson Key",
+      "category": "Crate Keys",
+      "price": 50,
+      "tag": "CRIMSON",
+      "image": "assets/crimson.svg",
+      "desc": "Unlock rewards from the Crimson Crate."
+    },
+    {
+      "id": "key-amethyst",
+      "name": "Amethyst Key",
+      "category": "Crate Keys",
+      "price": 75,
+      "tag": "AMETHYST",
+      "image": "assets/amethyst.svg",
+      "desc": "Unlock rewards from the Amethyst Crate."
+    },
+    {
+      "id": "key-god",
+      "name": "God Key",
+      "category": "Crate Keys",
+      "price": 100,
+      "tag": "GOD",
+      "image": "assets/god.svg",
+      "desc": "Unlock rewards from the God Crate."
+    }
+  ]
+}

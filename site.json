@@ -1,5 +1,13 @@
 {
-  "title": "MergeSMP \u2014 Minecraft Network",
-  "description": "Premium Survival \u2022 Economy \u2022 PvP",
-  "logo": "mcfleet-logo.jpg"
+  "title": "MergeSMP",
+  "homepage": "index.html",
+  "pages": [
+    "index.html",
+    "features.html",
+    "store.html",
+    "cart.html",
+    "discord.html",
+    "login.html",
+    "404.html"
+  ]
 }
