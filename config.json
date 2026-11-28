@@ -1,0 +1,14 @@
+{
+  "serverName": "MergeSMP",
+  "serverIp": "mergesmp.play.hosting",
+  "discord": "https://discord.gg/qkrEyvx2ye",
+  "store": "https://mergesmp.craftingstore.net",
+  "currency": "INR",
+  "modes": [
+    "Survival",
+    "Economy",
+    "PvP"
+  ],
+  "accent": "#ff3030",
+  "secondary": "#21d4fd"
+}

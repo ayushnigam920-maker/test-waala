@@ -1,0 +1,1 @@
+Upload every file in this folder to the same website root. Set index.html as homepage. Keep styles.css, JSON files and logo files alongside the HTML files. Store cart is a preview; checkout opens the official CraftingStore page.
